@@ -1,0 +1,81 @@
+{
+ "country": "Philippines",
+ "at_a_glance": [
+  {
+   "value": "112,729,484",
+   "label": "Population, 1 July 2024 census",
+   "cite": "{{country_overview.demographics:1}}"
+  },
+  {
+   "value": "12,577",
+   "label": "GDP per capita, PPP (international dollars), about, 2025",
+   "cite": "{{country_overview.demographics:6}}"
+  },
+  {
+   "value": "5.10%",
+   "label": "Current health expenditure, share of GDP, 2023",
+   "cite": "{{health_system.financing:1}}"
+  },
+  {
+   "value": "44.4%",
+   "label": "Out-of-pocket share of current health expenditure, 2023",
+   "cite": "{{health_system.financing:3}}"
+  },
+  {
+   "value": "0.79",
+   "label": "Physicians per 1,000 people, 2021",
+   "cite": "{{health_system.workforce:1}}"
+  },
+  {
+   "value": "69.9",
+   "label": "Life expectancy at birth, years, 2024",
+   "cite": "{{country_overview.demographics:10}}"
+  },
+  {
+   "value": "5.7%",
+   "label": "Population aged 65 and over, 2025",
+   "cite": "{{country_overview.demographics:8}}"
+  },
+  {
+   "value": "US$194",
+   "label": "Current health expenditure per capita, 2023, current US$",
+   "cite": "{{health_system.financing:2}}"
+  }
+ ],
+ "key_takeaways": [
+  "Health spending was 5.10 percent of GDP in 2023, from 4.18 percent in 2012, with 44.4 percent out of pocket.{{health_system.financing:1}}{{health_system.financing:3}}",
+  "The Department of Health proposed P358.8 billion for 2027, about 20 percent below the P448 billion appropriated for 2026.{{health_system.financing:6}}",
+  "The country had 0.79 physicians per 1,000 people in 2021, and around 37 percent of Filipino nurses work abroad.{{health_system.workforce:1}}{{health_system.workforce:5}}",
+  "Ischemic heart diseases caused 19.7 percent of registered deaths in 2025, and noncommunicable diseases 68.5 percent in 2021.{{country_overview.disease_prevalence:1}}{{country_overview.disease_prevalence:2}}"
+ ],
+ "health_system": [
+  "PhilHealth reported 33.3 million direct and 36.6 million indirect contributor members at the end of 2025.{{health_system.public_system:2}}",
+  "Zero balance billing covered 87 Department of Health hospitals in July 2025, and P10.377 billion was approved in September 2026.{{health_system.public_system:3}}{{health_system.public_system:4}}",
+  "PhilHealth is moving hospitals from fixed case rates to diagnosis-related groups, with at least 41 Central Visayas facilities piloting.{{health_system.outlook:3}}"
+ ],
+ "market": [
+  "PhilHealth accredited 1,111 private and 812 government hospitals in 2025, and private hospitals received 61 percent of claims paid.{{health_system.private_system:1}}",
+  "Among accredited private hospitals, 456 were Level 1, 347 were Level 2 and 62 were Level 3.{{health_system.private_system:1}}",
+  "The tracker lists sixteen active foreign partnerships in the Philippines, from the United States (four), Singapore (three) and Taiwan (two)."
+ ],
+ "risks": [
+  "The Vice President's Senate impeachment trial began on 6 July 2026, and a verdict could come before year end.{{country_overview.government:3}}{{country_overview.government:4}}",
+  "The Health Secretary changed twice between July and August 2026, and PhilHealth has a new president.{{country_overview.government:6}}",
+  "Growth slowed to 2.1 percent in the third quarter of 2026, and the central bank raised rates to 5.5 percent.{{country_overview.economy:1}}{{country_overview.economy:2}}"
+ ],
+ "recent": [
+  {
+   "date": "2026-11-25",
+   "text": "The Senate raised the 2027 PhilHealth subsidy to P94.2 billion (US$1.48 billion), pending bicameral talks with the House.{{recent_developments.0:1}}"
+  },
+  {
+   "date": "2026-10-27",
+   "text": "The Department of Finance said Bon Secours Mercy Health and AC Health plan a tertiary hospital campus in Pasig City.{{recent_developments.1:1}}"
+  },
+  {
+   "date": "2026-09-01",
+   "text": "The Department of Budget and Management approved P10.377 billion (US$163 million) for zero balance billing at government hospitals.{{recent_developments.2:1}}"
+  }
+ ],
+ "country_background": "The Philippines is a presidential republic with a bicameral Congress, and its capital is Manila.{{country_overview.demographics:2}}{{country_overview.demographics:3}} The 2024 census counted 112,729,484 people as of 1 July 2024.{{country_overview.demographics:1}} President Ferdinand R. Marcos Jr. leads the government.{{country_overview.demographics:2}} GDP grew 2.1 percent year on year in the third quarter of 2026, and GDP per person was about 12,577 international dollars (PPP) in 2025.{{country_overview.economy:1}}{{country_overview.demographics:6}} The population is young, with 5.7 percent aged 65 or older in 2025.{{country_overview.demographics:8}} The key risk is financing: the Department of Health proposed P358.8 billion for 2027, about 20 percent below 2026.{{health_system.financing:6}}"
+}
