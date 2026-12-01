@@ -1,0 +1,139 @@
+{
+ "note": "Each partnership is placed in the Philippine partner's home city; Makati, Quezon City and Taguig are shown as Manila (Metro Manila), and Mandaue as Cebu City.",
+ "bounds": [
+  119.5,
+  125.5,
+  9.0,
+  16.0
+ ],
+ "metros": [
+  "Manila",
+  "Cebu City",
+  "Iloilo City",
+  "Lipa City"
+ ],
+ "cities": {
+  "Manila": [
+   [
+    120.98,
+    14.6
+   ],
+   [
+    -60,
+    4
+   ]
+  ],
+  "Cebu City": [
+   [
+    123.89,
+    10.32
+   ],
+   [
+    12,
+    0
+   ]
+  ],
+  "Iloilo City": [
+   [
+    122.56,
+    10.72
+   ],
+   [
+    -70,
+    0
+   ]
+  ],
+  "Lipa City": [
+   [
+    121.16,
+    13.94
+   ],
+   [
+    12,
+    -8
+   ]
+  ]
+ },
+ "locations": {
+  "philippines--rutgers-university-rutgers-camden-school-of-nursing--university-of-the-philippines-manila-college-of-nursing": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--ucla-health-david-geffen-school-of-medicine-department-of-radiation-oncology--university-of-the-philippines-philippine-general-hospital-up-pgh": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--university-of-california-davis-betty-irene-moore-school-of-nursing--central-philippine-university-college-of-nursing": {
+   "cities": [
+    "Iloilo City"
+   ]
+  },
+  "philippines--university-of-washington-institute-for-health-metrics-and-evaluation--university-of-the-philippines-manila-college-of-public-health": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--asan-medical-center--makati-medical-center": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--hualien-tzu-chi-hospital-and-dalin-tzu-chi-hospital--chinese-general-hospital-and-medical-center": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--ihh-healthcare-singapore--chong-hua-hospital": {
+   "cities": [
+    "Cebu City"
+   ]
+  },
+  "philippines--ihh-healthcare-singapore-mount-elizabeth-hospital-medical-affiliate-programme--mary-mediatrix-medical-center": {
+   "cities": [
+    "Lipa City"
+   ]
+  },
+  "philippines--ihh-healthcare-singapore-mount-elizabeth-medical-affiliate-programme--manila-doctors-hospital": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--inje-university-including-inje-university-busan-paik-hospital--university-of-the-philippines-manila": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--nagasaki-university--university-of-the-philippines-manila": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--renji-hospital-shanghai-jiao-tong-university-school-of-medicine--chinese-general-hospital-and-medical-center": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--taipei-veterans-general-hospital--university-of-the-philippines-manila": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--tottori-university--university-of-the-philippines-manila": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--university-of-antwerp--university-of-the-philippines-manila-college-of-medicine-and-philippine-general-hospital": {
+   "cities": [
+    "Manila"
+   ]
+  },
+  "philippines--university-of-melbourne--st-luke-s-medical-center": {
+   "cities": [
+    "Manila"
+   ]
+  }
+ }
+}

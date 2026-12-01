@@ -1,0 +1,1043 @@
+{
+  "country": "Philippines",
+  "generated_date": "2026-12-01",
+  "research": {
+    "country_overview": {
+      "demographics": {
+        "facts": [
+          {
+            "label": "Capital",
+            "value": "Manila{{2}}"
+          },
+          {
+            "label": "Official languages",
+            "value": "Filipino and English{{3}}"
+          },
+          {
+            "label": "Population",
+            "value": "112,729,484 (1 July 2024 census){{1}}"
+          },
+          {
+            "label": "Area",
+            "value": "300,000 sq km (2024){{4}}"
+          },
+          {
+            "label": "GDP (PPP), total",
+            "value": "About 1.47 trillion international dollars (2025){{5}}"
+          },
+          {
+            "label": "GDP (PPP), per capita",
+            "value": "About 12,577 international dollars (2025){{6}}"
+          },
+          {
+            "label": "Government type",
+            "value": "Presidential republic with a bicameral Congress{{3}}"
+          },
+          {
+            "label": "Head of state and government",
+            "value": "President Ferdinand R. Marcos Jr.{{2}}"
+          },
+          {
+            "label": "Currency",
+            "value": "Philippine peso{{2}}"
+          },
+          {
+            "label": "Urban population",
+            "value": "55.8% (2025){{7}}"
+          },
+          {
+            "label": "Population aged 65 and over",
+            "value": "5.7% (2025){{8}}"
+          },
+          {
+            "label": "Total fertility rate",
+            "value": "1.89 births per woman (2024){{9}}"
+          },
+          {
+            "label": "Life expectancy at birth",
+            "value": "69.9 years (2024){{10}}"
+          }
+        ],
+        "narrative": "The 2024 Census of Population, conducted from July to September 2024, counted 112,729,484 people as of 1 July 2024, and the President declared that figure official in July 2025.{{1}} The Philippine Health Insurance Corporation works from a projected 2025 population of 113.86 million.{{11}} About 55.8 percent of residents lived in urban areas in 2025, which concentrates demand for specialist care in cities.{{7}}\n\nThe population is young. Only 5.7 percent of residents were 65 or older in 2025, compared with 8.0 percent in Malaysia and 16.0 percent in Thailand, and the fertility rate has fallen from 3.14 births per woman in 2012 to 1.89 in 2024.{{8}}{{9}}{{12}} Life expectancy at birth was 69.9 years in 2024, below Indonesia at 71.3, Vietnam at 74.7, Thailand at 76.6 and Malaysia at 76.8.{{10}}{{13}} A younger age structure keeps maternal, child and infectious disease services in demand, while the older cohort is growing from a small base and will add chronic disease demand over the next two decades.",
+        "sources": [
+          {
+            "author": "Ferdinand R. Marcos Jr.",
+            "title": "Proclamation No. 973, s. 2025: Declaring as official the 2024 population count of the Philippines",
+            "publisher": "Lawphil Project (Arellano Law Foundation)",
+            "date": "11 July 2025",
+            "url": "https://lawphil.net/executive/proc/proc2025/proc_973_2025.html"
+          },
+          {
+            "author": "ASEAN Secretariat",
+            "title": "Philippines",
+            "publisher": "Association of Southeast Asian Nations",
+            "date": "",
+            "url": "https://asean.org/member-states/philippines/"
+          },
+          {
+            "author": "Republic of the Philippines",
+            "title": "The 1987 Constitution of the Republic of the Philippines",
+            "publisher": "Chan Robles / Lawphil Project",
+            "date": "1987",
+            "url": "https://lawphil.net/consti/cons1987.html"
+          },
+          {
+            "author": "World Bank",
+            "title": "Surface area (sq. km) (AG.SRF.TOTL.K2), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/AG.SRF.TOTL.K2?format=json&date=2020:2025"
+          },
+          {
+            "author": "World Bank",
+            "title": "GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/NY.GDP.MKTP.PP.CD?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "GDP per capita, PPP (current international $) (NY.GDP.PCAP.PP.CD), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/NY.GDP.PCAP.PP.CD?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "Urban population (% of total population) (SP.URB.TOTL.IN.ZS), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SP.URB.TOTL.IN.ZS?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "Population ages 65 and above (% of total population) (SP.POP.65UP.TO.ZS), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SP.POP.65UP.TO.ZS?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "Fertility rate, total (births per woman) (SP.DYN.TFRT.IN), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SP.DYN.TFRT.IN?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "Life expectancy at birth, total (years) (SP.DYN.LE00.IN), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SP.DYN.LE00.IN?format=json"
+          },
+          {
+            "author": "Philippine Health Insurance Corporation",
+            "title": "Stats and Charts 2025 (as of December 31, 2025)",
+            "publisher": "PhilHealth",
+            "date": "23 June 2026",
+            "url": "https://www.philhealth.gov.ph/about_us/statsncharts/SNC_2025_20260623.pdf"
+          },
+          {
+            "author": "World Bank",
+            "title": "Population ages 65 and above (% of total population) (SP.POP.65UP.TO.ZS), Philippines and comparators",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL;IDN;VNM;THA;MYS/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=500&date=2025:2025"
+          },
+          {
+            "author": "World Bank",
+            "title": "Life expectancy at birth, total (years) (SP.DYN.LE00.IN), Philippines and comparators",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL;IDN;VNM;THA;MYS/indicator/SP.DYN.LE00.IN?format=json&per_page=500&date=2024:2024"
+          }
+        ]
+      },
+      "government": {
+        "narrative": "The 1987 Constitution describes the Philippines as a democratic and republican state.{{1}} The President and Vice President are elected by direct vote for a six-year term, and the President cannot be re-elected.{{1}} Congress has a 24-member Senate and a House of Representatives of no more than 250 members unless Congress fixes a different number.{{1}} Ferdinand R. Marcos Jr. is President.{{2}} The next presidential election falls on 8 May 2028, the second Monday of May.{{1}}\n\nVice President Sara Duterte faces a Senate impeachment trial that began on 6 July 2026.{{3}} Prosecutors withdrew three of four articles in October to focus on unexplained wealth, her defense began in November, and a verdict could come before year end.{{4}}{{5}} Conviction could bar her from the 2028 race.{{3}}{{5}} Health leadership has also changed often. Dr. Jose Pujalte Jr. replaced Dr. Teodoro Herbosa as Health Secretary on 13 July 2026, and Dr. Edwin Mercado replaced Pujalte on 10 August, when Dr. Beverly Ho was named PhilHealth president.{{6}} Hospital agreements may need reconfirming after leadership changes.",
+        "sources": [
+          {
+            "author": "Republic of the Philippines",
+            "title": "The 1987 Constitution of the Republic of the Philippines",
+            "publisher": "Chan Robles / Lawphil Project",
+            "date": "1987",
+            "url": "https://lawphil.net/consti/cons1987.html"
+          },
+          {
+            "author": "Ferdinand R. Marcos Jr.",
+            "title": "Proclamation No. 973, s. 2025",
+            "publisher": "Lawphil Project (Arellano Law Foundation)",
+            "date": "11 July 2025",
+            "url": "https://lawphil.net/executive/proc/proc2025/proc_973_2025.html"
+          },
+          {
+            "author": "Al Jazeera",
+            "title": "Impeachment trial of Philippine Vice President Sara Duterte begins",
+            "publisher": "Al Jazeera",
+            "date": "6 July 2026",
+            "url": "https://www.aljazeera.com/news/2026/7/6/impeachment-trial-of-philippine-vice-president-sara-duterte-begins"
+          },
+          {
+            "author": "Karen Lema and Nestor Corrales",
+            "title": "Explainer: Where does Philippine VP Sara Duterte's impeachment trial stand?",
+            "publisher": "Reuters via Interaksyon (Philstar)",
+            "date": "10 November 2026",
+            "url": "https://interaksyon.philstar.com/politics-issues/2026/11/10/321626/explainer-where-does-philippine-vp-sara-dutertes-impeachment-trial-stand/"
+          },
+          {
+            "author": "Karen Lema (Reuters)",
+            "title": "VP Sara's impeachment nears end as prosecutors stake case on unexplained wealth",
+            "publisher": "Reuters via Interaksyon (The Philippine Star)",
+            "date": "11 November 2026",
+            "url": "https://interaksyon.philstar.com/politics-issues/2026/11/11/321697/vp-saras-impeachment-nears-end-as-prosecutors-stake-case-on-unexplained-wealth/"
+          },
+          {
+            "author": "Giselle Ombay",
+            "title": "Marcos names Edwin Mercado as new DOH chief",
+            "publisher": "GMA News Online",
+            "date": "10 August 2026",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/997997/marcos-names-edwin-mercado-as-new-doh-chief/story/"
+          }
+        ]
+      },
+      "economy": {
+        "narrative": "The World Bank estimates the economy at about 1.47 trillion international dollars in 2025 on a purchasing power parity basis, or about 12,577 international dollars per person, up from 6,094 in 2012.{{3}}{{4}} Growth has recently weakened. The Philippine Statistics Authority reported that GDP grew 2.1 percent year on year in the third quarter of 2026, down from a revised 2.4 percent in the second quarter and 4.0 percent a year earlier, with growth for the first nine months at 2.5 percent.{{1}}\n\nEconomy, Planning, and Development Secretary Arsenio Balisacan attributed the slowdown to high food and energy prices, agricultural disruptions and weak investment.{{1}} Exports rose 8.6 percent, with electronics exports up 19.4 percent.{{1}} The central bank raised its target reverse repurchase rate by 50 basis points to 5.5 percent on 22 October 2026, its fourth straight increase, and said inflation should stay high through 2027 before approaching its 3.0 percent target in 2028.{{2}} Slower growth and high inflation add pressure on public finances, which matters for the 2027 health budget debate.",
+        "sources": [
+          {
+            "author": "Claire Dennis Mapa (PSA) and Arsenio Balisacan (DEPDev), reported by Joviland Rita",
+            "title": "PH economic growth slows to 2.1% in Q3 2026",
+            "publisher": "GMA News Online",
+            "date": "9 November 2026",
+            "url": "https://www.gmanetwork.com/news/money/economy/1008794/ph-economic-growth-slows-to-2-1-in-q3-2026/story/"
+          },
+          {
+            "author": "Jon Viktor D. Cabuenas",
+            "title": "BSP hikes rates by 50 basis points amid expected inflation, El Nino effects",
+            "publisher": "GMA News Online",
+            "date": "22 October 2026",
+            "url": "https://www.gmanetwork.com/news/money/economy/1006812/bsp-hikes-rates-by-50-basis-points-amid-expected-inflation-el-ni-o-effects/story/"
+          },
+          {
+            "author": "World Bank",
+            "title": "GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/NY.GDP.MKTP.PP.CD?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "GDP per capita, PPP (current international $) (NY.GDP.PCAP.PP.CD), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/NY.GDP.PCAP.PP.CD?format=json"
+          }
+        ]
+      },
+      "disease_prevalence": {
+        "facts": [
+          {
+            "label": "Top causes of death (January to December 2025, provisional)",
+            "value": "Ischemic heart diseases 19.7%, neoplasms 11.3%, cerebrovascular diseases 9.7%, pneumonia 7.0%, diabetes mellitus 6.1%{{1}}"
+          },
+          {
+            "label": "Deaths from noncommunicable diseases",
+            "value": "68.5% of total deaths (2021){{2}}"
+          },
+          {
+            "label": "Tobacco use, ages 15 and over",
+            "value": "19.9% overall; 35.4% of males and 4.4% of females (2024){{3}}"
+          }
+        ],
+        "narrative": "Noncommunicable disease dominates mortality. The Philippine Statistics Authority reported that ischemic heart diseases caused 135,250 registered deaths, or 19.7 percent of the total, in 2025, followed by neoplasms with 77,422 deaths (11.3 percent), cerebrovascular diseases with 66,988 (9.7 percent), pneumonia with 48,430 (7.0 percent) and diabetes mellitus with 41,656 (6.1 percent).{{1}} These provisional figures cover January to December 2025, were processed as of 31 May 2026, and may change in the final report due in January 2027.{{1}} The World Bank puts noncommunicable diseases at 68.5 percent of all deaths in 2021, up from 63.0 percent in 2010.{{2}}\n\nTobacco is the best documented risk factor. The World Health Organization estimated that 19.9 percent of Filipinos aged 15 and over used tobacco in 2024, including 35.4 percent of males and 4.4 percent of females, about 16.3 million people.{{3}} Cardiology, oncology and diabetes care are therefore the largest areas of clinical need.",
+        "sources": [
+          {
+            "author": "Philippine Statistics Authority",
+            "title": "2025 Causes of Death in the Philippines (Provisional as of 31 May 2026)",
+            "publisher": "Philippine Statistics Authority",
+            "date": "2026",
+            "url": "https://psa.gov.ph/content/2025-causes-death-philippines-provisional-31-may-2026"
+          },
+          {
+            "author": "World Bank",
+            "title": "Cause of death, by non-communicable diseases (% of total) (SH.DTH.NCOM.ZS), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SH.DTH.NCOM.ZS?format=json"
+          },
+          {
+            "author": "World Health Organization",
+            "title": "WHO global report on trends in prevalence of tobacco use 2000-2024 and projections 2025-2030",
+            "publisher": "World Health Organization",
+            "date": "2025",
+            "url": "https://www.who.int/publications/i/item/9789240116276"
+          }
+        ]
+      }
+    },
+    "health_system": {
+      "public_system": {
+        "narrative": "The Universal Health Care Act of 2019 (Republic Act 11223) is the legal base of the system and commits the state to give all Filipinos access to comprehensive services without financial hardship.{{1}} The Philippine Health Insurance Corporation, known as PhilHealth, is the national insurer. At the end of 2025 it reported 33.3 million direct contributor members and 36.6 million indirect contributor members, such as indigents and senior citizens, and it counts all 113.86 million Filipinos as covered under the Act.{{2}} For 2025 the premium rate for direct contributors was 5.0 percent of monthly basic salary, applied to salaries between a floor of P10,000 (US$157) and a ceiling of P100,000 (US$1,570).{{5}} Dr. Beverly Ho has led PhilHealth since August 2026.{{6}}\n\nPhilHealth had 812 government hospitals accredited at the end of 2025.{{2}} The Department of Health's zero balance billing policy, also called no balance billing, covered the 87 hospitals it runs directly in July 2025, for patients in basic accommodation.{{3}} In September 2026 the Department of Budget and Management approved P10.377 billion (US$163 million) to support the policy at Department of Health hospitals nationwide and at six pilot local government hospitals in Benguet, Batangas, Laguna, Quezon, Aklan and Sarangani, which also received a separate P1 billion (US$15.7 million).{{4}}",
+        "sources": [
+          {
+            "author": "Republic of the Philippines",
+            "title": "Republic Act No. 11223: Universal Health Care Act",
+            "publisher": "Lawphil Project (Arellano Law Foundation)",
+            "date": "2019",
+            "url": "https://lawphil.net/statutes/repacts/ra2019/ra_11223_2019.html"
+          },
+          {
+            "author": "Philippine Health Insurance Corporation",
+            "title": "Stats and Charts 2025 (as of December 31, 2025)",
+            "publisher": "PhilHealth",
+            "date": "23 June 2026",
+            "url": "https://www.philhealth.gov.ph/about_us/statsncharts/SNC_2025_20260623.pdf"
+          },
+          {
+            "author": "Rhodina Villanueva",
+            "title": "DOH's 'No Balance Billing' for 87 hospitals only",
+            "publisher": "The Philippine Star",
+            "date": "30 July 2025",
+            "url": "https://www.philstar.com/headlines/2025/07/30/2461721/dohs-no-balance-billing-87-hospitals-only"
+          },
+          {
+            "author": "Department of Budget and Management",
+            "title": "DBM approves P10.377-B for Zero Balance Billing, boosts gov't push to free patients from hospital costs",
+            "publisher": "Department of Budget and Management",
+            "date": "1 September 2026",
+            "url": "https://www.dbm.gov.ph/index.php/management-2/4192-dbm-approves-p10-377-b-for-zero-balance-billing-boosts-gov-t-push-to-free-patients-from-hospital-costs"
+          },
+          {
+            "author": "Philippine Health Insurance Corporation",
+            "title": "Advisory No. 2025-0002: Premium Contribution for All Direct Contributors for CY 2025",
+            "publisher": "PhilHealth",
+            "date": "2025",
+            "url": "https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf"
+          },
+          {
+            "author": "Giselle Ombay",
+            "title": "Marcos names Edwin Mercado as new DOH chief",
+            "publisher": "GMA News Online",
+            "date": "10 August 2026",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/997997/marcos-names-edwin-mercado-as-new-doh-chief/story/"
+          }
+        ]
+      },
+      "private_system": {
+        "narrative": "Private providers are a large part of hospital capacity. PhilHealth accredited 1,111 private hospitals and 812 government hospitals at the end of 2025, and private facilities received 61 percent of the P289.27 billion (US$4.54 billion) in claims it paid that year, or P176.88 billion (US$2.77 billion).{{1}} Of the accredited private hospitals, 456 were Level 1, 347 were Level 2 and 62 were Level 3.{{1}}\n\nConsolidation is under way. Metro Pacific Health, the health care arm of Metro Pacific Investments, grew to 31 hospitals in June 2026 with its investment in First United 23 Inc., which owns two hospitals in Batangas, and described the deal as its 19th and 20th provincial hospital partnership.{{2}} Ayala's AC Health and the US operator Bon Secours Mercy Health plan a tertiary hospital campus in Pasig City that the Department of Finance says could create about 3,000 jobs, though cost, bed capacity and opening date have not been disclosed.{{3}}{{4}} Chong Hua Hospital in Cebu signed a partnership with IHH Healthcare of Singapore in November 2024.{{5}}",
+        "sources": [
+          {
+            "author": "Philippine Health Insurance Corporation",
+            "title": "Stats and Charts 2025 (as of December 31, 2025)",
+            "publisher": "PhilHealth",
+            "date": "23 June 2026",
+            "url": "https://www.philhealth.gov.ph/about_us/statsncharts/SNC_2025_20260623.pdf"
+          },
+          {
+            "author": "Metro Pacific Health",
+            "title": "Metro Pacific Health Expands Hospital Network to 31 with Investment in United Doctors of St. Camillus Batangas Hospitals",
+            "publisher": "Metro Pacific Health",
+            "date": "30 June 2026",
+            "url": "https://metropacifichealth.com/news/article/metro-pacific-health-expands-hospital-network-to-31-with-investment-in-united-doctors-of-st-camillus-batangas-hospitals"
+          },
+          {
+            "author": "Department of Finance (published by Insider PH)",
+            "title": "DOF backs US firm-AC Health hospital project in Pasig",
+            "publisher": "Insider PH",
+            "date": "28 October 2026",
+            "url": "https://insiderph.com/dof-backs-us-firm-ac-health-hospital-project-in-pasig"
+          },
+          {
+            "author": "Context.ph",
+            "title": "AC Health, US partner plan Pasig hospital project",
+            "publisher": "Context.ph",
+            "date": "27 October 2026",
+            "url": "https://context.ph/2026/10/27/ac-health-us-partner-plan-pasig-hospital-project/"
+          },
+          {
+            "author": "Chong Hua Hospital",
+            "title": "Chong Hua Hospital proudly partners with IHH Healthcare",
+            "publisher": "Chong Hua Hospital",
+            "date": "11 November 2024",
+            "url": "https://chonghua.com.ph/events/chong-hua-hospital-proudly-partners-with-ihh-healthcare/"
+          }
+        ]
+      },
+      "financing": {
+        "facts": [
+          {
+            "label": "Current health expenditure, share of GDP",
+            "value": "5.10% (2023); 4.18% in 2012{{1}}"
+          },
+          {
+            "label": "Current health expenditure per capita",
+            "value": "US$194 (2023, current US$){{2}}"
+          },
+          {
+            "label": "Out-of-pocket share of current health expenditure",
+            "value": "44.4% (2023); 58.3% in 2012{{3}}"
+          },
+          {
+            "label": "Domestic general government share of current health expenditure",
+            "value": "42.4% (2023){{4}}"
+          },
+          {
+            "label": "Comparison, current health expenditure share of GDP (2023)",
+            "value": "Philippines 5.10%, Vietnam 4.56%, Thailand 4.54%, Malaysia 3.96%, Indonesia 2.70%{{5}}"
+          },
+          {
+            "label": "DOH proposed budget, 2027",
+            "value": "P358.8 billion (US$5.63 billion), against P448 billion (US$7.03 billion) appropriated for 2026{{6}}"
+          },
+          {
+            "label": "PhilHealth subsidy in the 2027 National Expenditure Program",
+            "value": "P74.4 billion (US$1.17 billion), against P129.78 billion (US$2.04 billion) under the 2026 appropriations act{{7}}"
+          },
+          {
+            "label": "PhilHealth subsidy in the Senate version of the 2027 budget (November 2026, pending bicameral talks)",
+            "value": "P94.2 billion (US$1.48 billion){{10}}"
+          }
+        ],
+        "narrative": "Current health expenditure was 5.1 percent of GDP in 2023, up from 4.2 percent in 2012 and above Vietnam, Thailand, Malaysia and Indonesia, and spending was about US$194 per person.{{1}}{{2}}{{5}} Out-of-pocket payments covered 44.4 percent of current health expenditure in 2023, down from 58.3 percent in 2012, while domestic general government spending covered 42.4 percent.{{3}}{{4}}\n\nThe 2027 budget is contested. The Department of Health proposed P358.8 billion (US$5.63 billion) for 2027, about 20 percent below the P448 billion (US$7.03 billion) appropriated for 2026, although its Secretary put the cut at 21 percent.{{6}} The National Expenditure Program gave PhilHealth a subsidy of P74.4 billion (US$1.17 billion), against P129.78 billion (US$2.04 billion) in 2026, while officials say the insurer needs about P244 billion (US$3.83 billion) to pay claims for indirect contributors.{{7}}{{8}} In late November 2026 the Senate version raised the subsidy to P94.2 billion (US$1.48 billion), pending bicameral talks.{{10}} In 2025 PhilHealth paid P289.27 billion (US$4.54 billion) in claims.{{9}}",
+        "sources": [
+          {
+            "author": "World Bank",
+            "title": "Current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SH.XPD.CHEX.GD.ZS?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "Current health expenditure per capita (current US$) (SH.XPD.CHEX.PC.CD), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SH.XPD.CHEX.PC.CD?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "Out-of-pocket expenditure (% of current health expenditure) (SH.XPD.OOPC.CH.ZS), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SH.XPD.OOPC.CH.ZS?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "Domestic general government health expenditure (% of current health expenditure) (SH.XPD.GHED.CH.ZS), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SH.XPD.GHED.CH.ZS?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "Current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS), Philippines and comparators",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL;IDN;VNM;THA;MYS/indicator/SH.XPD.CHEX.GD.ZS?format=json&per_page=500&date=2023:2023"
+          },
+          {
+            "author": "Sherylin Untalan",
+            "title": "DOH seeks P358.8-B budget for 2027, needs more for PhilHealth, hospitals",
+            "publisher": "GMA News Online",
+            "date": "2026",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/1000930/doh-seeks-p358-8-b-budget-for-2027-needs-more-for-philhealth-hospitals/story/"
+          },
+          {
+            "author": "Jeffrey G. Damicog",
+            "title": "PhilHealth budget cut slammed",
+            "publisher": "Daily Tribune",
+            "date": "30 September 2026",
+            "url": "https://tribune.net.ph/2026/09/30/philhealth-budget-cut-slammed"
+          },
+          {
+            "author": "Sherylin Untalan",
+            "title": "PhilHealth requests P170B for 2027 to enhance benefits, lower costs",
+            "publisher": "GMA News Online",
+            "date": "4 September 2026",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/1001186/philhealth-requests-p170b-for-2027-to-enhance-benefits-lower-costs/story/"
+          },
+          {
+            "author": "Philippine Health Insurance Corporation",
+            "title": "Stats and Charts 2025 (as of December 31, 2025)",
+            "publisher": "PhilHealth",
+            "date": "23 June 2026",
+            "url": "https://www.philhealth.gov.ph/about_us/statsncharts/SNC_2025_20260623.pdf"
+          },
+          {
+            "author": "Daily Tribune",
+            "title": "Senate Redirects P20B from Crisis Aid to PhilHealth Subsidy in 2027 Budget",
+            "publisher": "Daily Tribune",
+            "date": "25 November 2026",
+            "url": "https://tribune.net.ph/2026/11/25/senate-cuts-p20b-from-aics-map-to-boost-philhealth-subsidy"
+          },
+          {
+            "author": "Manila Bulletin",
+            "title": "Ejercito sponsors 2027 national budget, pushes for P378.6-B investment in public health",
+            "publisher": "Manila Bulletin",
+            "date": "23 November 2026",
+            "url": "https://mb.com.ph/2026/11/23/ejercito-sponsors-2027-national-budget-pushes-for-p3786-b-investment-in-public-health"
+          }
+        ]
+      },
+      "workforce": {
+        "facts": [
+          {
+            "label": "Physicians per 1,000",
+            "value": "0.79 (2021){{1}}"
+          },
+          {
+            "label": "Nurses and midwives per 1,000",
+            "value": "4.79 (2021){{2}}"
+          },
+          {
+            "label": "Comparison, physicians per 1,000 (latest year)",
+            "value": "Vietnam 1.11 (2021), Thailand 0.54 (2021), Malaysia 2.34 (2023), Indonesia 0.52 (2023), East Asia and Pacific 2.40 (2022), OECD members 3.43 (2022){{4}}"
+          },
+          {
+            "label": "Physicians per 10,000, CHED figure (2026)",
+            "value": "7.92, against 10 recommended by WHO{{3}}"
+          }
+        ],
+        "narrative": "The World Bank reports 0.79 physicians per 1,000 people in 2021, a rise from 0.56 in 2012 but well below Malaysia at 2.34, the East Asia and Pacific average at 2.40 and the OECD average at 3.43.{{1}}{{4}} Nurses and midwives numbered 4.79 per 1,000 in 2021.{{2}} In June 2026 the Commission on Higher Education cited 7.92 physicians per 10,000 people, the same figure as the World Bank's, against the 10 per 10,000 it says the World Health Organization recommends.{{3}}\n\nThe country trains many nurses and loses many to overseas jobs. The OECD found that about 270,000 Philippine-born nurses worked in OECD countries in 2020 and 2021, more than from any other country, and that around 37 percent of Filipino nurses work abroad.{{5}} In May 2024 the Health Secretary said the Philippines was short of about 190,000 health workers.{{6}} In 2023 the Asia Pacific Foundation of Canada reported nearly 4,500 unfilled nursing posts in public hospitals, which it linked to low pay, long hours and a lack of benefits.{{7}} Staffing is likely to limit new services.",
+        "sources": [
+          {
+            "author": "World Bank",
+            "title": "Physicians (per 1,000 people) (SH.MED.PHYS.ZS), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SH.MED.PHYS.ZS?format=json"
+          },
+          {
+            "author": "World Bank",
+            "title": "Nurses and midwives (per 1,000 people) (SH.MED.NUMW.P3), Philippines",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL/indicator/SH.MED.NUMW.P3?format=json"
+          },
+          {
+            "author": "The Philippine Star",
+            "title": "CHED OKs doctorate programs in 5 state universities",
+            "publisher": "The Philippine Star",
+            "date": "19 June 2026",
+            "url": "https://www.philstar.com/bansa/2026/06/19/2536231/ched-oks-doctorate-programs-5-state-universities"
+          },
+          {
+            "author": "World Bank",
+            "title": "Physicians (per 1,000 people) (SH.MED.PHYS.ZS), Philippines and comparators",
+            "publisher": "World Bank Indicators API (World Development Indicators)",
+            "date": "2026-11-11",
+            "url": "https://api.worldbank.org/v2/country/PHL;IDN;VNM;THA;MYS;OED;EAS;WLD/indicator/SH.MED.PHYS.ZS?format=json&per_page=500&date=2019:2025"
+          },
+          {
+            "author": "OECD",
+            "title": "Health at a Glance 2025: International migration of nurses",
+            "publisher": "OECD",
+            "date": "November 2025",
+            "url": "https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/international-migration-of-nurses_9f4ba769.html"
+          },
+          {
+            "author": "ANN/Vietnam News",
+            "title": "Philippines still short of 190,000 health workers; many in the industry prefer working overseas",
+            "publisher": "The Star (Malaysia)",
+            "date": "27 May 2024",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2024/05/27/philippines-still-short-of-190000-health-workers-many-in-the-industry-prefer-working-overseas"
+          },
+          {
+            "author": "Asia Pacific Foundation of Canada",
+            "title": "Exodus of Filipino Nurses Abroad Prompts Plan to Hire Unlicensed Nurses",
+            "publisher": "Asia Pacific Foundation of Canada",
+            "date": "6 July 2023",
+            "url": "https://www.asiapacific.ca/publication/exodus-filipino-nurses-abroad-prompts-plan-hire-unlicensed"
+          }
+        ]
+      },
+      "education": {
+        "narrative": "Doctor of Medicine programs are being extended to state universities to widen supply beyond Manila. In June 2026 the Commission on Higher Education approved the first and second years of Doctor of Medicine programs at five state universities for academic year 2026 to 2027: Visayas State University, Eastern Samar State University, the University of Eastern Philippines, Benguet State University and Cotabato State University.{{1}} With these approvals, at least one state university offers a medicine program in every region except the newly created Negros Island Region, which the commission named as the next priority.{{2}}\n\nIn May 2024 the Health Secretary noted that 20 state universities and colleges offered medical courses.{{4}} Nursing graduates must pass the national licensure examination, where the passing score is 75 percent, and the Professional Regulation Commission is the national licensing agency.{{3}} Graduates are recruited heavily by foreign employers, which links training capacity to the emigration pressure described above.",
+        "sources": [
+          {
+            "author": "The Philippine Star",
+            "title": "CHED OKs doctorate programs in 5 state universities",
+            "publisher": "The Philippine Star",
+            "date": "19 June 2026",
+            "url": "https://www.philstar.com/bansa/2026/06/19/2536231/ched-oks-doctorate-programs-5-state-universities"
+          },
+          {
+            "author": "Sheryllin Untalan",
+            "title": "CHED approves medicine programs in 5 state universities",
+            "publisher": "GMA News Online",
+            "date": "2026",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/991879/ched-approves-medicine-programs-in-5-state-universities/story/"
+          },
+          {
+            "author": "Asia Pacific Foundation of Canada",
+            "title": "Exodus of Filipino Nurses Abroad Prompts Plan to Hire Unlicensed Nurses",
+            "publisher": "Asia Pacific Foundation of Canada",
+            "date": "6 July 2023",
+            "url": "https://www.asiapacific.ca/publication/exodus-filipino-nurses-abroad-prompts-plan-hire-unlicensed"
+          },
+          {
+            "author": "ANN/Vietnam News",
+            "title": "Philippines still short of 190,000 health workers; many in the industry prefer working overseas",
+            "publisher": "The Star (Malaysia)",
+            "date": "27 May 2024",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2024/05/27/philippines-still-short-of-190000-health-workers-many-in-the-industry-prefer-working-overseas"
+          }
+        ]
+      },
+      "outlook": {
+        "narrative": "Financing is the main open issue. The proposed 2027 budget cuts the Department of Health total and the PhilHealth subsidy at the same time that the insurer projects higher claims, and a reform advocate doubted that the Universal Health Care target of a 38 percent out-of-pocket share by 2028 can be met if subsidies keep falling short.{{1}}{{4}} The Senate version raised the PhilHealth subsidy to P94.2 billion (US$1.48 billion) in late November 2026, but bicameral talks will set the final amount.{{6}} Within the proposal, regional hospitals and other Department of Health facilities would receive P107.29 billion (US$1.68 billion), P1.30 billion (US$20.4 million) more than in 2026, and the funding also supports zero balance billing.{{2}}\n\nPayment reform is moving ahead. PhilHealth is preparing hospitals to move from fixed case rates to diagnosis-related groups, and at least 41 facilities in Central Visayas joined the pilot in 2026.{{3}} Leadership is another risk, since Dr. Edwin Mercado became Health Secretary in August 2026 after Dr. Jose Pujalte Jr. resigned less than a month into the job, and Dr. Beverly Ho took over PhilHealth.{{5}} Demand from private patients should keep growing, but public financing and workforce supply will decide how fast the system improves.",
+        "sources": [
+          {
+            "author": "Sherylin Untalan",
+            "title": "DOH seeks P358.8-B budget for 2027, needs more for PhilHealth, hospitals",
+            "publisher": "GMA News Online",
+            "date": "2026",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/1000930/doh-seeks-p358-8-b-budget-for-2027-needs-more-for-philhealth-hospitals/story/"
+          },
+          {
+            "author": "Darryl John Esguerra",
+            "title": "DOH hospitals get funding boost in 2027",
+            "publisher": "PTV News (Philippine News Agency)",
+            "date": "2026",
+            "url": "https://ptvnews.ph/?p=252152"
+          },
+          {
+            "author": "Mitchelle L. Palaubsanon",
+            "title": "41 hospitals in CV to pilot PhilHealth's new payment system",
+            "publisher": "The Freeman (The Philippine Star)",
+            "date": "3 August 2026",
+            "url": "https://www.philstar.com/headlines/2026/08/03/2546654/41-hospitals-cv-pilot-philhealths-new-payment-system"
+          },
+          {
+            "author": "Jeffrey G. Damicog",
+            "title": "PhilHealth budget cut slammed",
+            "publisher": "Daily Tribune",
+            "date": "30 September 2026",
+            "url": "https://tribune.net.ph/2026/09/30/philhealth-budget-cut-slammed"
+          },
+          {
+            "author": "Giselle Ombay",
+            "title": "Marcos names Edwin Mercado as new DOH chief",
+            "publisher": "GMA News Online",
+            "date": "10 August 2026",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/997997/marcos-names-edwin-mercado-as-new-doh-chief/story/"
+          },
+          {
+            "author": "Daily Tribune",
+            "title": "Senate Redirects P20B from Crisis Aid to PhilHealth Subsidy in 2027 Budget",
+            "publisher": "Daily Tribune",
+            "date": "25 November 2026",
+            "url": "https://tribune.net.ph/2026/11/25/senate-cuts-p20b-from-aics-map-to-boost-philhealth-subsidy"
+          }
+        ]
+      },
+      "competitive_landscape": {
+        "narrative": "Foreign groups work mostly through affiliations. IHH Healthcare Singapore signed with Chong Hua Hospital in November 2024, Manila Doctors Hospital in October 2025 and Mary Mediatrix Medical Center in November 2025.{{1}}{{2}}{{3}} Makati Medical Center signed a partnership with Parkway Hospitals Singapore in 2019 and a physician exchange contract in September 2023.{{4}}{{5}} The University of Melbourne and St. Luke's Medical Center signed a memorandum of understanding in September 2026.{{6}}",
+        "closing": "As of September 2026 the Department of Tourism's accreditation network included 13 hospitals, and six Philippine hospitals held Joint Commission International accreditation.{{7}} The Philippines is also a source of patients. One commentary argues that affluent and middle-class Filipinos travel to Singapore, Thailand and elsewhere for cancer, cardiology and other care, while the country draws only a small share of the medical travelers who go to Thailand, Singapore and Malaysia.{{8}} The planned Pasig campus is framed partly as a way to keep more health spending at home.{{9}}",
+        "sources": [
+          {
+            "author": "Chong Hua Hospital",
+            "title": "Chong Hua Hospital proudly partners with IHH Healthcare",
+            "publisher": "Chong Hua Hospital",
+            "date": "11 November 2024",
+            "url": "https://chonghua.com.ph/events/chong-hua-hospital-proudly-partners-with-ihh-healthcare/"
+          },
+          {
+            "author": "Manila Doctors Hospital",
+            "title": "Manila Doctors Hospital Elevates Global Standards Through Partnership with IHH Healthcare",
+            "publisher": "Manila Doctors Hospital",
+            "date": "October 2025",
+            "url": "https://www.maniladoctors.com.ph/article/manila-doctors-hospital-elevates-global-standards-through-partnership-with-ihh-healthcare"
+          },
+          {
+            "author": "Context.ph",
+            "title": "Mediatrix, Mount Elizabeth Hospital partners in upgrading care in Southern Luzon",
+            "publisher": "Context.ph",
+            "date": "9 December 2025",
+            "url": "https://context.ph/2025/12/09/mediatrix-mount-elizabeth-hospital-partners-in-upgrading-care-in-southern-luzon/"
+          },
+          {
+            "author": "Makati Medical Center",
+            "title": "MakatiMed inks partnership with Singapore-based hospital group",
+            "publisher": "Makati Medical Center",
+            "date": "2 May 2019",
+            "url": "https://www.makatimed.net.ph/news/makatimed-inks-partnership-with-singapore-based-hospital-group/"
+          },
+          {
+            "author": "Makati Medical Center",
+            "title": "MakatiMed Teams Up with Singapore's Healthcare Network, Parkway Hospitals",
+            "publisher": "Makati Medical Center",
+            "date": "20 October 2023",
+            "url": "https://www.makatimed.net.ph/news/makatimed-teams-up-with-singapores-healthcare-network-parkway-hospitals/"
+          },
+          {
+            "author": "University of Melbourne",
+            "title": "New leadership immersion program with St Luke's Medical Center in the Philippines to strengthen patient care",
+            "publisher": "University of Melbourne Professional Development",
+            "date": "2026",
+            "url": "https://study.unimelb.edu.au/study-with-us/professional-development/for-organisations/news/new-leadership-immersion-program-with-st-lukes-medical-center-in-the-philippines-to-strengthen-patient-care"
+          },
+          {
+            "author": "Daily Tribune",
+            "title": "DOT seeks more investments in medical, wellness tourism",
+            "publisher": "Daily Tribune",
+            "date": "12 October 2026",
+            "url": "https://tribune.net.ph/2026/10/12/dot-seeks-more-investments-in-medical-wellness-tourism"
+          },
+          {
+            "author": "Jaemin Park",
+            "title": "Why Philippine health tourism keeps falling behind",
+            "publisher": "Daily Tribune (opinion)",
+            "date": "10 January 2026",
+            "url": "https://tribune.net.ph/2026/01/10/why-philippine-health-tourism-keeps-falling-behind"
+          },
+          {
+            "author": "Context.ph",
+            "title": "AC Health, US partner plan Pasig hospital project",
+            "publisher": "Context.ph",
+            "date": "27 October 2026",
+            "url": "https://context.ph/2026/10/27/ac-health-us-partner-plan-pasig-hospital-project/"
+          }
+        ],
+        "tracker_country": "Philippines"
+      }
+    },
+    "recent_developments": [
+      {
+        "date": "2026-11-25",
+        "headline": "Senate raises the 2027 PhilHealth subsidy to P94.2 billion",
+        "summary": "The Senate version of the 2027 budget raised the PhilHealth subsidy to P94.2 billion (US$1.48 billion) by moving about P19.8 billion (US$311 million) out of social welfare crisis and medical aid programs. House lawmakers are expected to contest the change in bicameral talks.{{1}}",
+        "sources": [
+          {
+            "author": "Daily Tribune",
+            "title": "Senate Redirects P20B from Crisis Aid to PhilHealth Subsidy in 2027 Budget",
+            "publisher": "Daily Tribune",
+            "date": "25 November 2026",
+            "url": "https://tribune.net.ph/2026/11/25/senate-cuts-p20b-from-aics-map-to-boost-philhealth-subsidy"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-27",
+        "headline": "Bon Secours Mercy Health and AC Health plan a Pasig hospital campus",
+        "summary": "The Department of Finance said US operator Bon Secours Mercy Health and Ayala's AC Health plan a tertiary hospital campus in Pasig City. It is expected to create about 3,000 jobs and combine specialized services with research and clinical training for Filipino doctors and nurses.{{1}}",
+        "sources": [
+          {
+            "author": "Department of Finance (published by Insider PH)",
+            "title": "DOF backs US firm-AC Health hospital project in Pasig",
+            "publisher": "Insider PH",
+            "date": "28 October 2026",
+            "url": "https://insiderph.com/dof-backs-us-firm-ac-health-hospital-project-in-pasig"
+          }
+        ]
+      },
+      {
+        "date": "2026-09-01",
+        "headline": "Budget department funds zero balance billing",
+        "summary": "The Department of Budget and Management approved P10.377 billion (US$163 million) for the Department of Health to support zero balance billing, which limits what eligible patients owe at government hospitals. It covers Department of Health hospitals nationwide and six pilot local government hospitals, which also received a separate P1 billion (US$15.7 million).{{1}}",
+        "sources": [
+          {
+            "author": "Department of Budget and Management",
+            "title": "DBM approves P10.377-B for Zero Balance Billing, boosts gov't push to free patients from hospital costs",
+            "publisher": "Department of Budget and Management",
+            "date": "1 September 2026",
+            "url": "https://www.dbm.gov.ph/index.php/management-2/4192-dbm-approves-p10-377-b-for-zero-balance-billing-boosts-gov-t-push-to-free-patients-from-hospital-costs"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-10",
+        "headline": "Edwin Mercado named Health Secretary",
+        "summary": "President Marcos appointed Dr. Edwin Mercado, formerly head of PhilHealth, as Health Secretary. He replaced Dr. Jose Pujalte Jr., who resigned for health reasons less than a month after taking office.{{1}}",
+        "sources": [
+          {
+            "author": "Giselle Ombay",
+            "title": "Marcos names Edwin Mercado as new DOH chief",
+            "publisher": "GMA News Online",
+            "date": "10 August 2026",
+            "url": "https://www.gmanetwork.com/news/topstories/nation/997997/marcos-names-edwin-mercado-as-new-doh-chief/story/"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-03",
+        "headline": "PhilHealth pilots diagnosis-related group payments",
+        "summary": "At least 41 hospitals and health facilities in Central Visayas joined PhilHealth's pilot of a payment system based on the complexity of illness, replacing fixed case rates, as part of financing reforms under the Universal Health Care Act.{{1}}",
+        "sources": [
+          {
+            "author": "Mitchelle L. Palaubsanon",
+            "title": "41 hospitals in CV to pilot PhilHealth's new payment system",
+            "publisher": "The Freeman (The Philippine Star)",
+            "date": "3 August 2026",
+            "url": "https://www.philstar.com/headlines/2026/08/03/2546654/41-hospitals-cv-pilot-philhealths-new-payment-system"
+          }
+        ]
+      }
+    ]
+  },
+  "resolution_log": [
+    "Causes of death updated to the PSA full-year 2025 provisional release (data processed as of 31 May 2026): psa.gov.ph returns 403 here, so counts were read from the release through search excerpts and two independent verifiers; ranks and percentages cross-checked for consistency.",
+    "Corrected: Senate 2027 budget figures (PhilHealth subsidy P94.2 billion, DOH Senate figure left out because sources conflict (P378.6 billion vs P353.58 billion), pending bicameral talks); the 21 percent cut restated as about 20 percent; zero balance billing updated to the September 2026 approval of P10.377 billion with six pilot local government hospitals; nursing posts dated 2023 with the OECD emigration figure added; Parkway and Makati Medical Center dated to 2019 and September 2023; election date tied to the Constitution; health secretary chain and PhilHealth president added.",
+    "Replaced the hospital beds chart (World Bank, ending 2021) with PhilHealth-accredited hospitals by ownership and level, December 2025. The Thailand physician value is kept as published and the chart note says the World Bank Thai series is irregular.",
+    "Not readable from this environment: psa.gov.ph, pia.gov.ph, comelec.gov.ph, oecd.org, mb.com.ph and the University of Melbourne news page (403). The Manila Doctors Hospital page loads without extractable text. The PhilHealth 2026 premium advisory was not located, so the 2025 advisory is cited as published.",
+    "Bon Secours Mercy Health and AC Health are described as planning a Pasig campus only; no signed agreement is dated, so it is not a tracker row."
+  ],
+  "csi_manual": {
+    "patient_volume_and_revenue": "",
+    "referral_sources": "",
+    "relationship_history": "",
+    "complications": "",
+    "key_contacts": "",
+    "opportunities": "",
+    "csi_recommendation": ""
+  },
+  "charts": [
+    {
+      "id": "spending",
+      "page": "health",
+      "kind": "line",
+      "title": "Philippines: health spending and out-of-pocket share, 2012 to 2023",
+      "unit": "%",
+      "note": "Current health expenditure as a share of GDP, and out-of-pocket spending as a share of current health expenditure. 2023 is the latest year in the World Bank series.",
+      "highlight": "Philippines",
+      "series": [
+        {
+          "name": "Current health expenditure (% of GDP)",
+          "points": [
+            [
+              "2012",
+              4.18
+            ],
+            [
+              "2013",
+              4.27
+            ],
+            [
+              "2014",
+              3.7
+            ],
+            [
+              "2015",
+              3.9
+            ],
+            [
+              "2016",
+              3.95
+            ],
+            [
+              "2017",
+              3.96
+            ],
+            [
+              "2018",
+              3.95
+            ],
+            [
+              "2019",
+              4.17
+            ],
+            [
+              "2020",
+              5.16
+            ],
+            [
+              "2021",
+              5.98
+            ],
+            [
+              "2022",
+              5.16
+            ],
+            [
+              "2023",
+              5.1
+            ]
+          ]
+        },
+        {
+          "name": "Out-of-pocket (% of current health expenditure)",
+          "points": [
+            [
+              "2012",
+              58.31
+            ],
+            [
+              "2013",
+              57.57
+            ],
+            [
+              "2014",
+              52.38
+            ],
+            [
+              "2015",
+              51.18
+            ],
+            [
+              "2016",
+              50.49
+            ],
+            [
+              "2017",
+              50.15
+            ],
+            [
+              "2018",
+              50.44
+            ],
+            [
+              "2019",
+              48.79
+            ],
+            [
+              "2020",
+              44.56
+            ],
+            [
+              "2021",
+              41.22
+            ],
+            [
+              "2022",
+              44.63
+            ],
+            [
+              "2023",
+              44.36
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "author": "World Bank",
+          "title": "Current health expenditure (% of GDP) (SH.XPD.CHEX.GD.ZS), Philippines",
+          "publisher": "World Bank Indicators API (World Development Indicators)",
+          "date": "2026-11-11",
+          "url": "https://api.worldbank.org/v2/country/PHL/indicator/SH.XPD.CHEX.GD.ZS?format=json"
+        },
+        {
+          "author": "World Bank",
+          "title": "Out-of-pocket expenditure (% of current health expenditure) (SH.XPD.OOPC.CH.ZS), Philippines",
+          "publisher": "World Bank Indicators API (World Development Indicators)",
+          "date": "2026-11-11",
+          "url": "https://api.worldbank.org/v2/country/PHL/indicator/SH.XPD.OOPC.CH.ZS?format=json"
+        }
+      ],
+      "split": true
+    },
+    {
+      "id": "workforce",
+      "page": "health",
+      "kind": "bar",
+      "title": "Physicians per 1,000 people, Philippines and comparators (latest year available)",
+      "unit": "per 1,000",
+      "note": "Latest year available for each country or group in the World Bank series, shown in brackets; comparison years differ (2021, 2022 and 2023). The World Bank series for Thailand is irregular from year to year, so its bar should be read with care.",
+      "highlight": "Philippines (2021)",
+      "series": [
+        {
+          "name": "Physicians per 1,000",
+          "points": [
+            [
+              "Indonesia (2023)",
+              0.52
+            ],
+            [
+              "Thailand (2021)",
+              0.54
+            ],
+            [
+              "Philippines (2021)",
+              0.79
+            ],
+            [
+              "Vietnam (2021)",
+              1.11
+            ],
+            [
+              "World (2022)",
+              1.86
+            ],
+            [
+              "Malaysia (2023)",
+              2.34
+            ],
+            [
+              "East Asia & Pacific (2022)",
+              2.4
+            ],
+            [
+              "OECD (2022)",
+              3.43
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "author": "World Bank",
+          "title": "Physicians (per 1,000 people) (SH.MED.PHYS.ZS), Philippines and comparators",
+          "publisher": "World Bank Indicators API (World Development Indicators)",
+          "date": "2026-11-11",
+          "url": "https://api.worldbank.org/v2/country/PHL;IDN;VNM;THA;MYS;OED;EAS;WLD/indicator/SH.MED.PHYS.ZS?format=json&per_page=500&date=2019:2025"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "page": "market",
+      "kind": "bar",
+      "title": "Philippines: PhilHealth-accredited hospitals by ownership and level, December 2025",
+      "unit": "hospitals",
+      "note": "Hospitals accredited by PhilHealth as of 31 December 2025: 812 government and 1,111 private, 1,923 in all.",
+      "highlight": "Private",
+      "series": [
+        {
+          "name": "Accredited hospitals",
+          "points": [
+            [
+              "Government level 1",
+              333
+            ],
+            [
+              "Government level 2",
+              72
+            ],
+            [
+              "Government level 3",
+              61
+            ],
+            [
+              "Government infirmary",
+              346
+            ],
+            [
+              "Private level 1",
+              456
+            ],
+            [
+              "Private level 2",
+              347
+            ],
+            [
+              "Private level 3",
+              62
+            ],
+            [
+              "Private infirmary",
+              246
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "author": "Philippine Health Insurance Corporation",
+          "title": "Stats and Charts 2025 (as of December 31, 2025)",
+          "publisher": "PhilHealth",
+          "date": "23 June 2026",
+          "url": "https://www.philhealth.gov.ph/about_us/statsncharts/SNC_2025_20260623.pdf"
+        }
+      ]
+    }
+  ]
+}

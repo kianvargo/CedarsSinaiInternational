@@ -5363,6 +5363,754 @@
       "id": "nigeria--peking-university-people-s-hospital-named-variously-in-press-as-people-s-university-hospital-beijing--university-of-abuja-teaching-hospital"
     },
     {
+      "foreign_institution": "Rutgers University (Rutgers-Camden School of Nursing)",
+      "foreign_country": "United States",
+      "group": "US academic medical centers",
+      "indian_partner": "University of the Philippines Manila (College of Nursing)",
+      "partner_city": "Manila",
+      "type": "Training and education",
+      "description": "UP Manila and Rutgers-Camden School of Nursing signed an agreement on 7 January 2026 setting a framework for academic collaboration and joint research. A Rutgers learning abroad program on women's health also runs in the Philippines.",
+      "status": "Active",
+      "start": "2026-01",
+      "end": "",
+      "last_evidence": "2026-01",
+      "evidence": "UP Manila news item reports the ceremonial signing on 7 January 2026 with the College of Nursing dean and Rutgers faculty. The article calls it both an MOA and an MOU. No Rutgers release found.",
+      "sources": [
+        {
+          "author": "UP Manila",
+          "title": "UP Manila, Rutgers University Sign Joint MOA on Academic Partnership",
+          "publisher": "University of the Philippines Manila",
+          "date": "2026-01",
+          "url": "https://www.upm.edu.ph/cpt_news/up-manila-rutgers-university-sign-joint-moa-on-academic-partnership/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--rutgers-university-rutgers-camden-school-of-nursing--university-of-the-philippines-manila-college-of-nursing"
+    },
+    {
+      "foreign_institution": "UCLA Health (David Geffen School of Medicine, Department of Radiation Oncology)",
+      "foreign_country": "United States",
+      "group": "US academic medical centers",
+      "indian_partner": "University of the Philippines Philippine General Hospital (UP-PGH)",
+      "partner_city": "Manila",
+      "type": "Training and education",
+      "description": "Two UP-PGH medical physicists completed a four-week observership at UCLA, funded by the UCLA Global Health Collaboration Award established in 2024, to launch the first SRS and SBRT program at UP-PGH. UCLA faculty have continued virtual mentorship since.",
+      "status": "Active",
+      "start": "2024",
+      "end": "",
+      "last_evidence": "2025-09",
+      "evidence": "UCLA Global Health Program page describes the training and ongoing mentorship and lists UP-PGH Radiation Oncology as a Global Health Collaboration Award project. A UCLA and UP-PGH abstract was presented at the ASTRO 2025 annual meeting. Exact signing date not found.",
+      "sources": [
+        {
+          "author": "UCLA Global Health Program",
+          "title": "Global Health Collaboration Grant supports radiation therapy training at UCLA for Filipino partners",
+          "publisher": "UCLA David Geffen School of Medicine",
+          "date": "",
+          "url": "https://globalhealth.med.ucla.edu/fiat-lux"
+        },
+        {
+          "author": "UCLA Global Health Program",
+          "title": "Global Health Collaboration Award",
+          "publisher": "UCLA David Geffen School of Medicine",
+          "date": "",
+          "url": "https://globalhealth.med.ucla.edu/index.php/grants-and-awards/global-health-collaboration-award"
+        },
+        {
+          "author": "Eala MA et al.",
+          "title": "Building Sustainable Global Health Partnerships in Radiation Oncology",
+          "publisher": "ASTRO Annual Meeting 2025",
+          "date": "2025",
+          "url": "https://am25.astro.org/sessions/pqa-05-21639/building-sustainable-global-health-partnerships-in-radiation-oncology-108003"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--ucla-health-david-geffen-school-of-medicine-department-of-radiation-oncology--university-of-the-philippines-philippine-general-hospital-up-pgh"
+    },
+    {
+      "foreign_institution": "University of California, Davis (Betty Irene Moore School of Nursing)",
+      "foreign_country": "United States",
+      "group": "US academic medical centers",
+      "indian_partner": "Central Philippine University (College of Nursing)",
+      "partner_city": "Iloilo City",
+      "type": "Training and education",
+      "description": "UC Davis School of Nursing and Central Philippine University signed an Agreement of Cooperation and an MOU on 1 April 2025 for advanced practice nursing education, annual global learning experiences and joint work on rural healthcare access. A joint health teaching mission followed in Iloilo in December 2025.",
+      "status": "Active",
+      "start": "2025-04",
+      "end": "",
+      "last_evidence": "2025-12",
+      "evidence": "CPU news post of 4 April 2025 reports the Agreement of Cooperation and MOU signed on 1 April 2025 in Sacramento; CPU's College of Nursing reported a joint health teaching and medical mission with the Betty Irene Moore School of Nursing on 10 December 2025. The April date is the signing; the December item is later follow-up.",
+      "sources": [
+        {
+          "author": "Central Philippine University",
+          "title": "UC Davis and CPU forge historic partnership to advance nursing education and healthcare access",
+          "publisher": "Central Philippine University",
+          "date": "2025-04-04",
+          "url": "https://cpu.edu.ph/news/uc-davis-and-cpu-forge-historic-partnership-to-advance-nursing-education-and-healthcare-access/"
+        },
+        {
+          "author": "Central Philippine University",
+          "title": "CPU-CON partners with Betty Irene Moore School of Nursing UC-Davis California USA to conduct Health Teaching & Medical Mission",
+          "publisher": "Central Philippine University",
+          "date": "2025-12",
+          "url": "https://cpu.edu.ph/news/cpu-con-partners-with-betty-irene-moore-school-of-nursing-uc-davis-california-usa-to-conduct-health-teaching-medical-mission/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--university-of-california-davis-betty-irene-moore-school-of-nursing--central-philippine-university-college-of-nursing"
+    },
+    {
+      "foreign_institution": "University of Washington (Institute for Health Metrics and Evaluation)",
+      "foreign_country": "United States",
+      "group": "US academic medical centers",
+      "indian_partner": "University of the Philippines Manila (College of Public Health)",
+      "partner_city": "Manila",
+      "type": "Research collaboration",
+      "description": "UP Manila and IHME signed a memorandum of understanding on 28 July 2025 for burden of disease estimation, forecasting and capacity building. The work includes joint research, co-authored publications and a Philippine Capstone Report on Global Burden of Disease 2023 data.",
+      "status": "Active",
+      "start": "2025-07",
+      "end": "",
+      "last_evidence": "2025-07",
+      "evidence": "UP Manila news item reports the MOU signed 28 July 2025 during a two-day workshop hosted by the College of Public Health.",
+      "sources": [
+        {
+          "author": "UP Manila",
+          "title": "UP Manila and IHME Sign MOU to Strengthen Health Data Collaboration",
+          "publisher": "University of the Philippines Manila",
+          "date": "2025-07",
+          "url": "https://www.upm.edu.ph/cpt_news/up-manila-and-ihme-sign-mou-to-strengthen-health-data-collaboration/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--university-of-washington-institute-for-health-metrics-and-evaluation--university-of-the-philippines-manila-college-of-public-health"
+    },
+    {
+      "foreign_institution": "Asan Medical Center",
+      "foreign_country": "South Korea",
+      "group": "Other foreign health systems",
+      "indian_partner": "Makati Medical Center",
+      "partner_city": "Makati",
+      "type": "Training and education",
+      "description": "Asan Medical Center and Makati Medical Center signed an MOU for an observership and mentoring program in liver transplantation. Asan's team later performed Makati Medical Center's first living donor liver transplant.",
+      "status": "Active",
+      "start": "2023-11",
+      "end": "",
+      "last_evidence": "2025-07",
+      "evidence": "Makati Medical Center's news page of 22 November 2023 reports the MOU signed that day. Its page of 21 July 2025 describes the first living donor liver transplant as the result of hands-on training and partnership with Asan.",
+      "sources": [
+        {
+          "author": "Makati Medical Center",
+          "title": "Makati Medical Center Broadens Horizons Through Partnership with Asan Medical Center, South Korea",
+          "publisher": "Makati Medical Center",
+          "date": "2023-11-22",
+          "url": "https://www.makatimed.net.ph/news/makati-medical-center-broadens-horizons-through-partnership-with-asan-medical-center-south-korea/"
+        },
+        {
+          "author": "Makati Medical Center",
+          "title": "Makati Medical Center Makes History with Its First Living Donor Liver Transplant",
+          "publisher": "Makati Medical Center",
+          "date": "2025-07-21",
+          "url": "https://www.makatimed.net.ph/news/makati-medical-center-makes-history-with-its-first-living-donor-liver-transplant/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--asan-medical-center--makati-medical-center"
+    },
+    {
+      "foreign_institution": "Hualien Tzu Chi Hospital and Dalin Tzu Chi Hospital",
+      "foreign_country": "Taiwan",
+      "group": "Other foreign health systems",
+      "indian_partner": "Chinese General Hospital and Medical Center",
+      "partner_city": "Manila",
+      "type": "Training and education",
+      "description": "The two Tzu Chi hospitals in Taiwan and Chinese General Hospital signed an MOU for sharing knowledge and expertise, particularly in Traditional Chinese Medicine.",
+      "status": "Active",
+      "start": "2025-09",
+      "end": "",
+      "last_evidence": "2025-09",
+      "evidence": "Tzu Chi Philippines reported on 22 September 2025 that the MOU was signed on 18 September 2025 at the Chinese General Hospital boardroom in Manila. The report comes from the Tzu Chi foundation rather than a hospital newsroom.",
+      "sources": [
+        {
+          "author": "Joy Rojas",
+          "title": "Taiwan-based Tzu Chi doctors strengthen ties with Philippine counterparts",
+          "publisher": "Tzu Chi Philippines",
+          "date": "2025-09-22",
+          "url": "https://www.tzuchi.org.ph/news/features-and-stories/taiwan-based-tzu-chi-doctors-strengthen-ties-with-philippine-counterparts/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--hualien-tzu-chi-hospital-and-dalin-tzu-chi-hospital--chinese-general-hospital-and-medical-center"
+    },
+    {
+      "foreign_institution": "IHH Healthcare Singapore",
+      "foreign_country": "Singapore",
+      "group": "Other foreign health systems",
+      "indian_partner": "Chong Hua Hospital",
+      "partner_city": "Cebu City and Mandaue",
+      "type": "Clinical affiliation",
+      "description": "Chong Hua Hospital and IHH Healthcare signed a partnership agreement that widens the hospital's referral network for local and international patients. Chong Hua says it also opens international subspecialty training for its medical staff.",
+      "status": "Active",
+      "start": "2024-11",
+      "end": "",
+      "last_evidence": "2024-11",
+      "evidence": "Chong Hua's own events page, dated 11 November 2024, reports the agreement signing with IHH's Singapore, Philippines and Bangladesh country manager and the IHH Philippine office director present. The page gives no signing date or agreement terms, and no IHH-side release was found.",
+      "sources": [
+        {
+          "author": "Chong Hua Hospital",
+          "title": "Chong Hua Hospital proudly partners with IHH Healthcare",
+          "publisher": "Chong Hua Hospital",
+          "date": "2024-11-11",
+          "url": "https://chonghua.com.ph/events/chong-hua-hospital-proudly-partners-with-ihh-healthcare/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--ihh-healthcare-singapore--chong-hua-hospital"
+    },
+    {
+      "foreign_institution": "IHH Healthcare Singapore (Mount Elizabeth Hospital, Medical Affiliate Programme)",
+      "foreign_country": "Singapore",
+      "group": "Other foreign health systems",
+      "indian_partner": "Mary Mediatrix Medical Center",
+      "partner_city": "Lipa City",
+      "type": "Clinical affiliation",
+      "description": "Mary Mediatrix Medical Center joined IHH Healthcare's Medical Affiliate Programme through a partnership with Mount Elizabeth Hospital. It covers shared expertise, patient referrals and second opinions, and staff training at Mount Elizabeth and Gleneagles.",
+      "status": "Active",
+      "start": "2025-11",
+      "end": "",
+      "last_evidence": "2025-12",
+      "evidence": "BusinessMirror of 27 November 2025 reports the signing; Context.ph of 9 December 2025 describes the agreement with the IHH Singapore country manager quoted. BusinessMirror returned 403 to the fetch tool, Context.ph was read in full. Verified by two independent verifiers.",
+      "sources": [
+        {
+          "author": "Context.ph",
+          "title": "Mediatrix, Mount Elizabeth Hospital partners in upgrading care in Southern Luzon",
+          "publisher": "Context.ph",
+          "date": "2025-12-09",
+          "url": "https://context.ph/2025/12/09/mediatrix-mount-elizabeth-hospital-partners-in-upgrading-care-in-southern-luzon/"
+        },
+        {
+          "author": "BusinessMirror",
+          "title": "Mary Mediatrix Medical Center signs Strategic Partnership with Mount Elizabeth Hospital to expand regional healthcare access",
+          "publisher": "BusinessMirror",
+          "date": "2025-11-27",
+          "url": "https://businessmirror.com.ph/2025/11/27/mary-mediatrix-medical-center-signs-strategic-partnership-with-mount-elizabeth-hospital-to-expand-regional-healthcare-access/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--ihh-healthcare-singapore-mount-elizabeth-hospital-medical-affiliate-programme--mary-mediatrix-medical-center"
+    },
+    {
+      "foreign_institution": "IHH Healthcare Singapore (Mount Elizabeth Medical Affiliate Programme)",
+      "foreign_country": "Singapore",
+      "group": "Other foreign health systems",
+      "indian_partner": "Manila Doctors Hospital",
+      "partner_city": "Manila",
+      "type": "Clinical affiliation",
+      "description": "Manila Doctors Hospital joined IHH Healthcare Singapore's Mount Elizabeth Medical Affiliate Programme through a memorandum of agreement. It sets a referral route for Filipino patients to IHH's Singapore hospitals and covers knowledge sharing and quality improvement.",
+      "status": "Active",
+      "start": "2025-10",
+      "end": "",
+      "last_evidence": "2025-12",
+      "evidence": "Manila Bulletin of 23 December 2025 reports the memorandum of agreement signed on 8 October 2025 at the hospital. Search results from a Chinese-language outlet (Shangbao, 28 December 2025) give the same date. The Manila Bulletin page returned 403 to the fetch tool, so the text was read only through search summaries, and no IHH or hospital release was found. Signing date 8 October 2025 confirmed by two independent verifiers against the hospital's page and Manila Bulletin of 23 December 2025.",
+      "sources": [
+        {
+          "author": "Manila Doctors Hospital",
+          "title": "Manila Doctors Hospital Elevates Global Standards Through Partnership with IHH Healthcare",
+          "publisher": "Manila Doctors Hospital",
+          "date": "2025-10",
+          "url": "https://www.maniladoctors.com.ph/article/manila-doctors-hospital-elevates-global-standards-through-partnership-with-ihh-healthcare"
+        },
+        {
+          "author": "Manila Bulletin",
+          "title": "Manila Doctors Hospital elevates global standards through partnership with IHH Healthcare",
+          "publisher": "Manila Bulletin",
+          "date": "2025-12-23",
+          "url": "https://mb.com.ph/2025/12/23/manila-doctors-hospital-elevates-global-standards-through-partnership-with-ihh-healthcare"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--ihh-healthcare-singapore-mount-elizabeth-medical-affiliate-programme--manila-doctors-hospital"
+    },
+    {
+      "foreign_institution": "Inje University (including Inje University Busan Paik Hospital)",
+      "foreign_country": "South Korea",
+      "group": "Other foreign health systems",
+      "indian_partner": "University of the Philippines Manila",
+      "partner_city": "Manila",
+      "type": "Research collaboration",
+      "description": "UP Manila and Inje University signed an agreement for joint research, student and faculty exchange, conferences and lectures. It builds on an earlier arrangement with the UP Manila teacher training center for health professions.",
+      "status": "Active",
+      "start": "2026-02",
+      "end": "",
+      "last_evidence": "2026-02",
+      "evidence": "UP Manila's news item of 26 February 2026 reports the agreement signed on 24 February 2026. An earlier UP Manila item of 28 March 2024 records the intent to collaborate with Inje University Busan Paik Hospital.",
+      "sources": [
+        {
+          "author": "Jennifer Manongdo",
+          "title": "UP Manila, Inje University Sign Agreement on Academic Partnership",
+          "publisher": "University of the Philippines Manila",
+          "date": "2026-02-26",
+          "url": "https://www.upm.edu.ph/cpt_news/up-manila-inje-university-sign-agreement-on-academic-partnership/"
+        },
+        {
+          "author": "University of the Philippines Manila",
+          "title": "NTTCHP, Inje University Busan Paik Hospital Forge Collaborative Intentions for Healthcare Innovation",
+          "publisher": "University of the Philippines Manila",
+          "date": "2024-03-28",
+          "url": "https://www.upm.edu.ph/cpt_news/nttchp-inje-university-busan-paik-hospital-forge-collaborative-intentions-for-healthcare-innovation/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--inje-university-including-inje-university-busan-paik-hospital--university-of-the-philippines-manila"
+    },
+    {
+      "foreign_institution": "Nagasaki University",
+      "foreign_country": "Japan",
+      "group": "Other foreign health systems",
+      "indian_partner": "University of the Philippines Manila",
+      "partner_city": "Manila",
+      "type": "Training and education",
+      "description": "UP Manila and Nagasaki University hold an existing memorandum of understanding and discussed its renewal. The talks covered exchanges, joint degrees, research, short courses and hospital-based field practice, including possible links between Philippine General Hospital and Nagasaki University Hospital.",
+      "status": "Active",
+      "start": "2017",
+      "end": "",
+      "last_evidence": "2025-12",
+      "evidence": "UP Manila's news item reports a renewal meeting on 12 December 2025 and a target of completing the renewed MOU by early 2026. The original signing date was not found, and no signed renewal was found. UP Manila states the two institutions have worked together since 2017. Kept Active on the dated renewal meeting; the original MOU date is not published.",
+      "sources": [
+        {
+          "author": "Charmaine Lingdas",
+          "title": "UP Manila, Nagasaki University Explore Renewed Collaboration",
+          "publisher": "University of the Philippines Manila",
+          "date": "2025-12",
+          "url": "https://www.upm.edu.ph/cpt_news/up-manila-nagasaki-university-explore-renewed-collaboration/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--nagasaki-university--university-of-the-philippines-manila"
+    },
+    {
+      "foreign_institution": "Renji Hospital, Shanghai Jiao Tong University School of Medicine",
+      "foreign_country": "China",
+      "group": "Other foreign health systems",
+      "indian_partner": "Chinese General Hospital and Medical Center",
+      "partner_city": "Manila",
+      "type": "Training and education",
+      "description": "Chinese General Hospital and Renji Hospital signed a medical cooperation MOU in 2024 focused on liver transplantation, covering physician training and technical guidance. A Filipino child received a liver transplant in Shanghai under the tie-up in early 2025.",
+      "status": "Active",
+      "start": "2024",
+      "end": "",
+      "last_evidence": "2026-02",
+      "evidence": "Chinese General Hospital's news posts of 1 August 2024 (MOA signing) and 12 February 2025 describe the 2024 MOU and the first transplant. The Daily Tribune of 27 February 2026 still reports on the first pediatric transplant under the tie-up. The exact signing day was not found.",
+      "sources": [
+        {
+          "author": "Chinese General Hospital and Medical Center",
+          "title": "Chinese General Hospital and Shanghai Renji Hospital Join Forces to Deepen China-Philippine Medical Cooperation",
+          "publisher": "Chinese General Hospital and Medical Center",
+          "date": "2025-02-12",
+          "url": "https://cghmc.com.ph/?p=4638"
+        },
+        {
+          "author": "Chinese General Hospital and Medical Center",
+          "title": "CGHMC and Renji Hospital of Shanghai Jiao Tong University School of Medicine MOA Signing",
+          "publisher": "Chinese General Hospital and Medical Center",
+          "date": "2024-08-01",
+          "url": "https://cghmc.com.ph/?p=3333"
+        },
+        {
+          "author": "Daily Tribune",
+          "title": "Go hails first Filipino pediatric liver transplant under CGHMC-Renji tie-up",
+          "publisher": "Daily Tribune",
+          "date": "2026-02-27",
+          "url": "https://tribune.net.ph/2026/02/27/go-hails-first-filipino-pediatric-liver-transplant-under-cghmcrenji-tie-up"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--renji-hospital-shanghai-jiao-tong-university-school-of-medicine--chinese-general-hospital-and-medical-center"
+    },
+    {
+      "foreign_institution": "Taipei Veterans General Hospital",
+      "foreign_country": "Taiwan",
+      "group": "Other foreign health systems",
+      "indian_partner": "University of the Philippines Manila",
+      "partner_city": "Manila",
+      "type": "Research collaboration",
+      "description": "Taipei Veterans General Hospital and UP Manila signed a memorandum of understanding on 14 May for cooperation in medical care, research and education, built on a joint artificial intelligence brain tumor project. UP Manila's chancellor also signed MoUs with the hospital and National Yang Ming Chiao Tung University in Taiwan.",
+      "status": "Active",
+      "start": "2025-05",
+      "end": "",
+      "last_evidence": "2025-05",
+      "evidence": "TVGH news page reports the signing on 14 May and cites the November 2024 Philippine FDA approval of DeepMets as past, so the year is 2025 (page shows no year). Project UTAK AI runs March 2024 to February 2027 under the MECO-TECO HAT initiative with Philippine General Hospital as a project partner. Year taken from the page's reference to the November 2024 FDA approval as past; confirmed by two verifiers.",
+      "sources": [
+        {
+          "author": "Taipei Veterans General Hospital International Medical Service Center",
+          "title": "Taiwan and the Philippines Collaborate to Advance Medical AI and International Healthcare Innovation",
+          "publisher": "Taipei Veterans General Hospital",
+          "date": "2025",
+          "url": "https://vghtpeimsc.tw/zh-tw/info/detail/149"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--taipei-veterans-general-hospital--university-of-the-philippines-manila"
+    },
+    {
+      "foreign_institution": "Tottori University",
+      "foreign_country": "Japan",
+      "group": "Other foreign health systems",
+      "indian_partner": "University of the Philippines Manila",
+      "partner_city": "Manila",
+      "type": "Training and education",
+      "description": "UP Manila and Tottori University signed a memorandum of agreement for student and faculty exchange and academic collaboration in education and scientific research.",
+      "status": "Active",
+      "start": "2025-10",
+      "end": "",
+      "last_evidence": "2025-10",
+      "evidence": "UP Manila's news item reports the signing on 21 October 2025 at the UP College of Medicine.",
+      "sources": [
+        {
+          "author": "Charmaine A. Lingdas",
+          "title": "UP Manila, Tottori University Advance Medical Education and Research",
+          "publisher": "University of the Philippines Manila",
+          "date": "2025-10",
+          "url": "https://www.upm.edu.ph/cpt_news/up-manila-tottori-university-advance-medical-education-and-research/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--tottori-university--university-of-the-philippines-manila"
+    },
+    {
+      "foreign_institution": "University of Antwerp",
+      "foreign_country": "Belgium",
+      "group": "Other foreign health systems",
+      "indian_partner": "University of the Philippines Manila College of Medicine and Philippine General Hospital",
+      "partner_city": "Manila",
+      "type": "Training and education",
+      "description": "The two universities have partnered since 2019. Antwerp medical students take clinical electives at Philippine General Hospital.",
+      "status": "Active",
+      "start": "2019",
+      "end": "",
+      "last_evidence": "2024-11",
+      "evidence": "UP Manila's news item reports a 26 November 2024 meeting to finalize preparations for 2025 clinical electives and discuss renewal of agreements.",
+      "sources": [
+        {
+          "author": "University of the Philippines Manila",
+          "title": "UP Manila, University of Antwerp Prepare for 2025 Clinical Electives",
+          "publisher": "University of the Philippines Manila",
+          "date": "2024-11",
+          "url": "https://www.upm.edu.ph/cpt_news/up-manila-university-of-antwerp-prepare-for-2025-clinical-electives/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--university-of-antwerp--university-of-the-philippines-manila-college-of-medicine-and-philippine-general-hospital"
+    },
+    {
+      "foreign_institution": "University of Melbourne",
+      "foreign_country": "Australia",
+      "group": "Other foreign health systems",
+      "indian_partner": "St. Luke's Medical Center",
+      "partner_city": "Quezon City and Taguig",
+      "type": "Training and education",
+      "description": "The University of Melbourne and St. Luke's Medical Center signed a memorandum of understanding on 15 September 2026 for a leadership immersion program, with a first intake expected in early 2027.",
+      "status": "Active",
+      "start": "2026-09",
+      "end": "",
+      "last_evidence": "2026-09",
+      "evidence": "University of Melbourne's professional development news item reports the signing ceremony at Parkville on 15 September, with a St. Luke's delegation led by its chief human resources officer, and a first intake in early 2027. The page returned 403 to the fetch tool, so the text was read through search excerpts. The year 2026 is inferred from the 2027 intake and the item's publication in autumn 2026 (verifiers read the date as late September or October 2026).",
+      "sources": [
+        {
+          "author": "University of Melbourne",
+          "title": "New leadership immersion program with St Luke's Medical Center in the Philippines to strengthen patient care",
+          "publisher": "University of Melbourne Professional Development",
+          "date": "2026-09",
+          "url": "https://study.unimelb.edu.au/study-with-us/professional-development/for-organisations/news/new-leadership-immersion-program-with-st-lukes-medical-center-in-the-philippines-to-strengthen-patient-care"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--university-of-melbourne--st-luke-s-medical-center"
+    },
+    {
+      "foreign_institution": "Johns Hopkins Medicine (Johns Hopkins Children's Center)",
+      "foreign_country": "United States",
+      "group": "US academic medical centers",
+      "indian_partner": "Philippine Children's Medical Center (PCMC)",
+      "partner_city": "Quezon City",
+      "type": "Training and education",
+      "description": "Johns Hopkins pediatric providers and PCMC have worked together for more than 30 years through observerships, resident rotations in Manila and a joint simulation-based education project in pediatric critical care. Hopkins trainees resumed one-month rotations in Manila in fall 2022.",
+      "status": "Unclear",
+      "start": "",
+      "end": "",
+      "last_evidence": "2022-11",
+      "evidence": "Hopkins Medicine article of November 2022 reports trainees returning to the Philippines after a pandemic pause; a 2021 Frontiers in Pediatrics paper co-authored by Hopkins and PCMC staff describes the bidirectional program. No dated evidence found since 2022, and no formal agreement text found (page not fetchable).",
+      "sources": [
+        {
+          "author": "Johns Hopkins Medicine",
+          "title": "Improving Maternal-Child Health in Limited-Resource Setting",
+          "publisher": "Johns Hopkins Medicine",
+          "date": "2022-11",
+          "url": "https://www.hopkinsmedicine.org/news/articles/2022/11/improving-maternal-child-health-in-limited-resource-setting"
+        },
+        {
+          "author": "Shilkofski NA et al.",
+          "title": "Bidirectional, multimodal pediatric critical care education (Hopkins and PCMC)",
+          "publisher": "Frontiers in Pediatrics",
+          "date": "2021",
+          "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.738975/full"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--johns-hopkins-medicine-johns-hopkins-children-s-center--philippine-children-s-medical-center-pcmc"
+    },
+    {
+      "foreign_institution": "Massachusetts General Hospital (Mass General Brigham)",
+      "foreign_country": "United States",
+      "group": "US academic medical centers",
+      "indian_partner": "DOST Philippine Council for Health Research and Development (PCHRD)",
+      "partner_city": "Taguig",
+      "type": "Government agreement",
+      "description": "DOST-PCHRD signed a memorandum with Massachusetts General Hospital and the US NIH in March 2021 for health research collaboration, training at Harvard-affiliated institutions and a planned disease screening laboratory at the Philippine Genome Center.",
+      "status": "Unclear",
+      "start": "2021-03",
+      "end": "",
+      "last_evidence": "2021-03",
+      "evidence": "Manila Bulletin report of 19 March 2021 on the signing; PCHRD annual reports not confirmed to mention follow-up. The Philippine party is a government research council, so the record is typed as a Government agreement; no follow-up after 2021 was found.",
+      "sources": [
+        {
+          "author": "Manila Bulletin",
+          "title": "DOST-PCHRD signs health research pact with Massachusetts General Hospital, US NIH",
+          "publisher": "Manila Bulletin",
+          "date": "2021-03-19",
+          "url": "https://mb.com.ph/2021/03/19/dost-pchrd-signs-health-research-pact-with-massachusetts-general-hospital-us-national-institutes-of-health"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--massachusetts-general-hospital-mass-general-brigham--dost-philippine-council-for-health-research-and-development-pchrd"
+    },
+    {
+      "foreign_institution": "UC Davis Comprehensive Cancer Center",
+      "foreign_country": "United States",
+      "group": "US academic medical centers",
+      "indian_partner": "Makati Medical Center",
+      "partner_city": "Makati",
+      "type": "Clinical affiliation",
+      "description": "MakatiMed signed an agreement with UC Davis Comprehensive Cancer Center for an international cancer care network, a cancer registry, training, second opinions and clinical rotations. A second opinion service launched in March 2023 and UC Davis took part in a joint oncology course in July 2023.",
+      "status": "Unclear",
+      "start": "2019",
+      "end": "",
+      "last_evidence": "2023-07",
+      "evidence": "MakatiMed release on the signing (undated, tied to its 50th anniversary), MakatiMed second opinion release of 29 March 2023, and UC Davis report of the July 2023 course. A UC Davis Synthesis article (Winter 2024) was found but could not be read. No evidence from October 2024 on.",
+      "sources": [
+        {
+          "author": "Makati Medical Center",
+          "title": "MakatiMed partners with top US hospital to advance cancer care",
+          "publisher": "Makati Medical Center",
+          "date": "",
+          "url": "https://www.makatimed.net.ph/news/makatimed-partners-with-top-us-hospital-to-advance-cancer-care/"
+        },
+        {
+          "author": "Makati Medical Center",
+          "title": "MakatiMed partners with renowned UC Davis Cancer Center for second-opinion consultations",
+          "publisher": "Makati Medical Center",
+          "date": "2023-03-29",
+          "url": "https://www.makatimed.net.ph/news/makatimed-partners-with-renowned-uc-davis-cancer-center-for-second-opinion-consultations"
+        },
+        {
+          "author": "UC Davis Health",
+          "title": "Cancer center partners with oncologists in the Philippines on latest treatments",
+          "publisher": "UC Davis Health",
+          "date": "2023-07",
+          "url": "https://health.ucdavis.edu/awards/about/cancer-center-partners-with-oncologists-in-the-philippines-on-latest-treatments/2023/07"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--uc-davis-comprehensive-cancer-center--makati-medical-center"
+    },
+    {
+      "foreign_institution": "University of Alabama at Birmingham",
+      "foreign_country": "United States",
+      "group": "US academic medical centers",
+      "indian_partner": "University of the Philippines Manila (UP Medical Informatics Unit)",
+      "partner_city": "Manila",
+      "type": "Training and education",
+      "description": "UP Manila and UAB signed a memorandum of understanding on 24 September 2024 formalizing an existing partnership. UAB proposed a US-accredited Master of Science in Health Informatics to complement UP Manila's curriculum.",
+      "status": "Unclear",
+      "start": "2024-09",
+      "end": "",
+      "last_evidence": "2024-09",
+      "evidence": "UP Manila news item dates the signing 24 September 2024, one week before the Active cutoff. No later activity found.",
+      "sources": [
+        {
+          "author": "UP Manila",
+          "title": "Seeing More Possibilities: UPM, University of Alabama at Birmingham formalize partnership with MOU",
+          "publisher": "University of the Philippines Manila",
+          "date": "2024-09",
+          "url": "https://www.upm.edu.ph/cpt_news/seeing-more-possibilities-upm-university-of-alabama-at-birmingham-formalize-partnership-with-mou/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--university-of-alabama-at-birmingham--university-of-the-philippines-manila-up-medical-informatics-unit"
+    },
+    {
+      "foreign_institution": "Hualien Tzu Chi Hospital",
+      "foreign_country": "Taiwan",
+      "group": "Other foreign health systems",
+      "indian_partner": "University of Santo Tomas",
+      "partner_city": "Manila",
+      "type": "Research collaboration",
+      "description": "Hualien Tzu Chi Hospital and the University of Santo Tomas signed an MOU for a research partnership. It followed a telomere clinical research and medical humanities workshop in Taiwan.",
+      "status": "Unclear",
+      "start": "2024-08",
+      "end": "",
+      "last_evidence": "2024-08",
+      "evidence": "UST's news item of 4 November 2024 reports the MOU signed on 14 August 2024 at the Rector's Hall. No activity after the signing was found.",
+      "sources": [
+        {
+          "author": "University of Santo Tomas",
+          "title": "HTCH, UST ink MoU for research partnership",
+          "publisher": "University of Santo Tomas",
+          "date": "2024-11-04",
+          "url": "https://www.ust.edu.ph/?p=184922"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--hualien-tzu-chi-hospital--university-of-santo-tomas"
+    },
+    {
+      "foreign_institution": "IHH Healthcare Singapore",
+      "foreign_country": "Singapore",
+      "group": "Other foreign health systems",
+      "indian_partner": "The Medical City",
+      "partner_city": "Pasig (Ortigas)",
+      "type": "Training and education",
+      "description": "The Medical City and IHH Healthcare Singapore signed a collaboration and benchmarking agreement for clinical education and innovation. It is expected to cover training, fellowships, attachments and study visits for doctors, nurses and administrators.",
+      "status": "Unclear",
+      "start": "2023-09",
+      "end": "",
+      "last_evidence": "2023-10",
+      "evidence": "The Medical City and Manila Bulletin (12 October 2023) headlines report the signing. Both pages were blocked to the fetch tool, so the details come from search summaries. No later dated activity was found.",
+      "sources": [
+        {
+          "author": "The Medical City",
+          "title": "Healthcare harmony: Medical City and IHH Healthcare Singapore seal collaboration and benchmarking agreement",
+          "publisher": "The Medical City",
+          "date": "2023-10",
+          "url": "https://www.themedicalcity.com/news/healthcare-harmony-medical-city-and-ihh-healthcare-singapore-seal-collaboration-and-benchmarking-agreement"
+        },
+        {
+          "author": "Manila Bulletin",
+          "title": "The Medical City and IHH Healthcare Singapore seal collaboration and benchmarking agreement",
+          "publisher": "Manila Bulletin",
+          "date": "2023-10-12",
+          "url": "https://mb.com.ph/2023/10/12/the-medical-city-and-ihh-healthcare-singapore-seal-collaboration-and-benchmarking-agreement"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--ihh-healthcare-singapore--the-medical-city"
+    },
+    {
+      "foreign_institution": "Parkway Hospitals Singapore (IHH Healthcare Singapore)",
+      "foreign_country": "Singapore",
+      "group": "Other foreign health systems",
+      "indian_partner": "Makati Medical Center",
+      "partner_city": "Makati",
+      "type": "Training and education",
+      "description": "Makati Medical Center signed a partnership contract with Parkway Hospitals Singapore in May 2019 and a physician exchange contract in September 2023.",
+      "status": "Unclear",
+      "start": "2019-05",
+      "end": "",
+      "last_evidence": "2023-10",
+      "evidence": "MakatiMed's news item of 2 May 2019 reports the first contract; its item of 20 October 2023 reports the physician exchange contract signed 25 September 2023. No later activity was found.",
+      "sources": [
+        {
+          "author": "Makati Medical Center",
+          "title": "MakatiMed inks partnership with Singapore-based hospital group",
+          "publisher": "Makati Medical Center",
+          "date": "2019-05-02",
+          "url": "https://www.makatimed.net.ph/news/makatimed-inks-partnership-with-singapore-based-hospital-group/"
+        },
+        {
+          "author": "Makati Medical Center",
+          "title": "MakatiMed Teams Up with Singapore's Healthcare Network, Parkway Hospitals",
+          "publisher": "Makati Medical Center",
+          "date": "2023-10-20",
+          "url": "https://www.makatimed.net.ph/news/makatimed-teams-up-with-singapores-healthcare-network-parkway-hospitals/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--parkway-hospitals-singapore-ihh-healthcare-singapore--makati-medical-center"
+    },
+    {
+      "foreign_institution": "Saku Central Hospital",
+      "foreign_country": "Japan",
+      "group": "Other foreign health systems",
+      "indian_partner": "University of the Philippines Manila School of Health Sciences",
+      "partner_city": "Manila",
+      "type": "Training and education",
+      "description": "UP Manila's School of Health Sciences and Saku Central Hospital signed an MOU for exchange of students, staff and faculty and joint human resource development in health education.",
+      "status": "Unclear",
+      "start": "2023-11",
+      "end": "",
+      "last_evidence": "2023-12",
+      "evidence": "UP Manila's news item of 15 December 2023 reports the MOU signed on 14 November 2023. No later activity was found. UP Manila's page gives the MOU term as November 2023 to October 2026, so it lapses unless renewed; no renewal was found, which keeps the status Unclear.",
+      "sources": [
+        {
+          "author": "University of the Philippines Manila",
+          "title": "UP Manila School of Health Sciences and Saku Central Hospital Sign MOU to Foster Collaboration in Health Education",
+          "publisher": "University of the Philippines Manila",
+          "date": "2023-12-15",
+          "url": "https://www.upm.edu.ph/cpt_news/university-of-the-philippines-manila-school-of-health-sciences-and-saku-central-hospital-sign-mou-to-foster-collaboration-in-health-education/"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--saku-central-hospital--university-of-the-philippines-manila-school-of-health-sciences"
+    },
+    {
+      "foreign_institution": "Tan Tock Seng Hospital (Centre for Asian Nursing Studies)",
+      "foreign_country": "Singapore",
+      "group": "Other foreign health systems",
+      "indian_partner": "Davao Doctors College",
+      "partner_city": "Davao City",
+      "type": "Training and education",
+      "description": "Davao Doctors College and Tan Tock Seng Hospital, through its Centre for Asian Nursing Studies, signed an MOU to share practices, exchange faculty and students, review nursing curricula and run joint nursing education research.",
+      "status": "Unclear",
+      "start": "2023-05",
+      "end": "",
+      "last_evidence": "2023-05",
+      "evidence": "SunStar Davao, published 19 May 2023, reports the MOU signed on Tuesday, 16 May 2023, at Davao Doctors College. No later activity was found.",
+      "sources": [
+        {
+          "author": "Ace June Rell S. Perez",
+          "title": "DDC inks partnership with Singapore-based hospital",
+          "publisher": "SunStar Davao",
+          "date": "2023-05-19",
+          "url": "https://www.sunstar.com.ph/davao/feature/ddc-inks-partnership-with-singapore-based-hospital"
+        }
+      ],
+      "country": "Philippines",
+      "last_checked": "2026-12-01",
+      "id": "philippines--tan-tock-seng-hospital-centre-for-asian-nursing-studies--davao-doctors-college"
+    },
+    {
       "foreign_institution": "Cleveland Clinic",
       "foreign_country": "United States",
       "group": "US academic medical centers",
